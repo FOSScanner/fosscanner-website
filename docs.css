@@ -1,6 +1,6 @@
 .docs-hero{padding:90px 0 75px;border-bottom:1px solid var(--line)}
 .docs-hero h1{font-family:ui-rounded,"SF Pro Rounded","Arial Rounded MT Bold",system-ui,sans-serif;font-size:clamp(3rem,7vw,6rem);line-height:.95;letter-spacing:-.08em;margin:0 0 24px}
-.docs-hero h1 em{font-style:normal;color:#617eb8}
+.docs-hero h1 em{font-style:normal;color:var(--accent)}
 .docs-hero>p:last-child{max-width:560px;color:var(--muted);font-size:1.18rem}
 .docs-layout{display:grid;grid-template-columns:190px minmax(0,700px);gap:80px;padding:70px 0 120px;align-items:start}
 .docs-nav{position:sticky;top:28px;display:grid;gap:12px;font-size:.88rem}
@@ -21,7 +21,7 @@
 .docs-cards span{color:#667487;font-size:.84rem}
 .notice{display:grid;gap:6px;margin:28px 0;padding:20px 22px;border-left:4px solid #617eb8;background:#e8edf6;border-radius:0 14px 14px 0}
 .notice span{color:#566477;font-size:.9rem}
-.docs-section a{color:#5879b9;text-decoration:underline;text-underline-offset:3px}
+.docs-section a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .docs-section code{padding:.15em .35em;background:#e8edf6;border-radius:5px;color:#35445a;font-size:.88em}
 .docs-section pre{overflow:auto;margin:26px 0;padding:20px 22px;background:#252e3b;color:#eef3fb;border-radius:14px;line-height:1.65}
 .docs-section pre code{padding:0;background:transparent;color:inherit;font-size:.9rem}
