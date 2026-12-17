@@ -16,10 +16,10 @@ The site is built with semantic HTML and responsive CSS. It does not require a J
 
 ## Repository structure
 
-- `index.html` — page content and metadata
-- `styles.css` — layout, responsive behavior, and visual styling
-- `assets/` — static media used by the page
-- `.github/workflows/deploy-pages.yml` — GitHub Pages deployment workflow
+- `index.html` contains the page content and metadata.
+- `styles.css` defines the layout, responsive behavior, and visual styling.
+- `assets/` contains the static media used by the page.
+- `.github/workflows/deploy-pages.yml` publishes the site to GitHub Pages.
 
 ## Deployment
 
